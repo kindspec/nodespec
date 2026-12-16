@@ -1,0 +1,22 @@
+# mermaid-spike export
+# argv: mermaid_spike.py export --help
+# start: 2026-10-11T04:21:41Z
+# nodespec HEAD: 2364767cda49fef301933e0638c89d10e7d9a36f
+# python: 3.13.5
+# git: git version 2.47.3
+# node: v24.20.0
+usage: mermaid_spike.py export [-h] [--transcript-dir TRANSCRIPT_DIR]
+                               --role {F,X} --out OUT [--commit COMMIT]
+
+options:
+  -h, --help            show this help message and exit
+  --transcript-dir TRANSCRIPT_DIR
+  --role {F,X}
+  --out OUT
+  --commit COMMIT
+# bound: False
+#   not bound: usage error
+
+
+# end: 2026-10-11T04:21:41Z
+# exited: exit status 0
