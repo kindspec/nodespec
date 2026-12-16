@@ -1433,3 +1433,14 @@ failed silently. This is not a bound, and no defect is claimed.
   - generator failures: 28.
 - **Sealed check:** 12 fixtures, 28 lines. H, X and F agree on every line.
   No group is VOID, and no fixture is disputed or malformed.
+
+## 2026-12-16 — §16. A transcript committed late
+
+`results/transcripts/2026-10-11T042141Z-export.txt` is committed now, not
+with the rest of the transcripts as §11.1 asks of every invocation. §8 and
+§9 say the launcher's transcripts were committed; this one was not. It
+stayed untracked in a local clone until this entry. It records
+`mermaid_spike.py export --help` at `2364767`, before any blind role ran:
+help output only, `bound: False`. No arm, role, fixture or verdict reads
+it, `harness/reverify.sh` skips it because it is not bound, and
+`sealed.json` and the verdicts are unchanged.
